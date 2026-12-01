@@ -14,13 +14,13 @@ export const ui = {
       titleBefore: '',
       titleEm: 'fan-made',
       titleAfter: 'tripleS projects',
-      date: 'November 26, 2026',
-      updateTitle: 'HAYEON ARCHIVE added',
+      date: 'December 1, 2026',
+      updateTitle: 'A new exhibition and two COSMO tools',
       updateBody:
-        'Browse Jeong HaYeon’s photos by date or album, watch her videos, and follow her activity timeline. Search her Objekts by season or pick a favorite card in the Objekt World Cup.',
+        'Visit the members’ galleries in THE 24TH ROOM. Add Objekts to photos with Cosmo Proof Shot or read your chats in Cosmo Talk Web.',
       today: 'today',
       status: 'last updated',
-      statusValue: 'November 26, 2026',
+      statusValue: 'December 1, 2026',
       directoryCount: 'sites in directory'
     },
     toolbar: {
@@ -111,13 +111,13 @@ export const ui = {
       titleBefore: '',
       titleEm: 'tripleS',
       titleAfter: '팬 프로젝트 모음',
-      date: '2026년 11월 26일',
-      updateTitle: 'HAYEON ARCHIVE 추가',
+      date: '2026년 12월 1일',
+      updateTitle: '멤버 전시와 코스모 도구 2종 추가',
       updateBody:
-        '정하연의 사진을 날짜·앨범별로 보고, 영상과 활동 타임라인을 살펴보세요. 시즌별 오브젝트를 둘러보거나 오브젝트 월드컵에서 마음에 드는 카드를 골라볼 수 있습니다.',
+        'THE 24TH ROOM에서 멤버들의 전시를 둘러보세요. Cosmo Proof Shot으로 오브젝트 인증샷을 만들거나 Cosmo Talk Web에서 대화 기록을 볼 수 있어요.',
       today: '오늘',
       status: '최근 업데이트',
-      statusValue: '2026년 11월 26일',
+      statusValue: '2026년 12월 1일',
       directoryCount: '등록 사이트'
     },
     toolbar: {
@@ -513,11 +513,32 @@ export const siteCopy = {
       description:
         'tripleS 정하연의 사진을 날짜와 앨범별로 보고, 영상과 활동 타임라인을 찾아볼 수 있습니다. 시즌별로 오브젝트를 둘러보거나 오브젝트 월드컵에서 가장 마음에 드는 카드를 골라보세요.',
       badges: ['사진·영상', '타임라인', '오브젝트']
+    },
+    'the-24th-room': {
+      tagline: '스물네 개의 방으로 만나는 tripleS 전시',
+      description:
+        '멤버마다 하나씩 마련된 방에서 초상 사진과 음악을 감상하고 작품을 직접 움직여 보세요. 오브젝트 미술관에서는 마음에 드는 카드를 골라 나만의 전시를 꾸밀 수 있습니다.',
+      badges: ['디지털 전시', '멤버 사진', '오브젝트 미술관']
+    },
+    'cosmo-proof-shot': {
+      tagline: '사진·영상에 오브젝트를 얹는 인증샷 편집기',
+      description:
+        '내 사진이나 영상 위에 오브젝트를 놓고 카드의 위치, 크기, 기울기를 조절해 보세요. 완성한 인증샷은 이미지나 영상으로 저장할 수 있습니다.',
+      badges: ['오브젝트', '인증샷', '영상 편집']
+    },
+    'cosmo-talk-web': {
+      tagline: '브라우저에서 쓰는 코스모톡',
+      description:
+        '브라우저에서 코스모톡 메시지를 읽고 답장을 보내거나 대화 기록을 내보낼 수 있습니다. 데모로 먼저 둘러보거나 내 COSMO 계정을 연결해 대화방을 열어 보세요.',
+      badges: ['코스모톡', '대화 내보내기', '데모']
     }
   }
 };
 
 export const siteSearchAliases = {
+  'the-24th-room': ['24throoms', 'the 24th room', '24th rooms', '24번째 방', '스물네 번째 방', '스물네 개의 방', 'bbangshion'],
+  'cosmo-proof-shot': ['cosmo proofshot', 'cosmo_proof_shot', '코스모 프루프샷', '코스모 인증샷', '오브젝트 인증샷', 'twkenxtis'],
+  'cosmo-talk-web': ['cosmo talk on web', 'cosmotalk', 'cosmo talk static', '코스모톡 웹', '코스모 톡', '코스모톡웹', 'twkenxtis'],
   wavhaus25: ['wavhaus 25', 'wav haus 25', '웨이브하우스25', '웨이브하우스 25', '웨이브 하우스 25', '코스모', 'P2P', '교환'],
   'lunar-gallery': ['lunar', 'lunar gallery', '루나', '루나 갤러리', '루나갤러리', '위시리스트', 'wishlist', 'want/have'],
   havant: ['하반트', '해번트', 'have want', 'want/have'],

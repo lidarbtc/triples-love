@@ -133,6 +133,7 @@ try {
       assert.equal(project.archiveReason, site.archiveReason ?? null);
       assert.equal(project.archiveUrl, site.archiveUrl ?? null);
       assert.deepEqual(project.aliases, siteSearchAliases[site.id] || []);
+      assert.deepEqual(project.links, site.links || []);
       for (const lang of ['en', 'ko']) {
         assert.deepEqual(project.locales[lang], {
           tagline: site.tagline, description: site.description, badges: site.badges,
