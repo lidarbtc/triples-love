@@ -356,7 +356,7 @@ export const sites = [
     id: "wav-archive",
     name: "WAV ARCHIVE",
     domain: "bbangshion.github.io",
-    url: "https://bbangshion.github.io/wav-archive/",
+    url: "https://bbangshion.github.io/the-24th-room/",
     category: "hub",
     addedAt: "2026-10-03T14:01:27+09:00",
     tagline: "tripleS member and activity guide",
