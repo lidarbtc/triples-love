@@ -14,13 +14,13 @@ export const ui = {
       titleBefore: '',
       titleEm: 'fan-made',
       titleAfter: 'tripleS projects',
-      date: 'December 1, 2026',
-      updateTitle: 'A new exhibition and two COSMO tools',
+      date: 'December 8, 2026',
+      updateTitle: 'Jiyeon Ballerina added',
       updateBody:
-        'Visit the members’ galleries in THE 24TH ROOM. Add Objekts to photos with Cosmo Proof Shot or read your chats in Cosmo Talk Web.',
+        'Browse tripleS member JiYeon’s photos, fancams, and curated video playlists, play the Jiyeon Puzzle game, or leave a note on the fan board.',
       today: 'today',
       status: 'last updated',
-      statusValue: 'December 1, 2026',
+      statusValue: 'December 8, 2026',
       directoryCount: 'sites in directory'
     },
     toolbar: {
@@ -111,13 +111,13 @@ export const ui = {
       titleBefore: '',
       titleEm: 'tripleS',
       titleAfter: '팬 프로젝트 모음',
-      date: '2026년 12월 1일',
-      updateTitle: '멤버 전시와 코스모 도구 2종 추가',
+      date: '2026년 12월 8일',
+      updateTitle: 'Jiyeon Ballerina 추가',
       updateBody:
-        'THE 24TH ROOM에서 멤버들의 전시를 둘러보세요. Cosmo Proof Shot으로 오브젝트 인증샷을 만들거나 Cosmo Talk Web에서 대화 기록을 볼 수 있어요.',
+        'tripleS 지연의 사진과 직캠, 영상 재생목록을 둘러보고 퍼즐 게임을 즐기거나 팬 보드에 응원 메시지를 남겨 보세요.',
       today: '오늘',
       status: '최근 업데이트',
-      statusValue: '2026년 12월 1일',
+      statusValue: '2026년 12월 8일',
       directoryCount: '등록 사이트'
     },
     toolbar: {
@@ -531,6 +531,12 @@ export const siteCopy = {
       description:
         '브라우저에서 코스모톡 메시지를 읽고 답장을 보내거나 대화 기록을 내보낼 수 있습니다. 데모로 먼저 둘러보거나 내 COSMO 계정을 연결해 대화방을 열어 보세요.',
       badges: ['코스모톡', '대화 내보내기', '데모']
+    },
+    jiyeonballerina: {
+      tagline: '지연 팬 아카이브·퍼즐',
+      description:
+        'tripleS 지연(S24)의 공식 사진과 직캠, 예능·COSMO Live·데뷔 전 영상 재생목록을 모아둔 팬사이트입니다. 지연 퍼즐 게임을 즐기거나 팬 메시지 보드에 응원 글을 남길 수 있습니다.',
+      badges: ['사진·영상', '퍼즐 게임', '팬 메시지']
     }
   }
 };
@@ -568,7 +574,8 @@ export const siteSearchAliases = {
   yeonjiarchive: ['연지 아카이브', '연지아카이브', '곽연지', 'Kwak YeonJi', 'S12', 'bbangshion', 'bbangshion.github.io/yeonji-archive', '월드컵', 'world cup'],
   chaewonarchive: ['채원 아카이브', '채원아카이브', '김채원', 'Kim ChaeWon', 'ChaeWon', 'S21', 'bbangshion', 'bbangshion.github.io/chaewon-archive', '월드컵', 'world cup'],
   hayeonos: ['하연 OS', '하연OS', '하연 운영체제', '정하연', 'Jeong HaYeon', 'HaYeon', 'S19', 'hayeon.eth', '방명록', 'guestbook', '고슴도치 찾기', 'Hedgehog Finder', '윈도우', 'Windows XP'],
-  'hayeonarchive-haus': ['하연 아카이브', '하연아카이브', '정하연', 'Jeong HaYeon', 'HaYeon', 'S19', 'bbangshion', 'bbangshion.github.io/hayeon-archive', '월드컵', 'world cup']
+  'hayeonarchive-haus': ['하연 아카이브', '하연아카이브', '정하연', 'Jeong HaYeon', 'HaYeon', 'S19', 'bbangshion', 'bbangshion.github.io/hayeon-archive', '월드컵', 'world cup'],
+  jiyeonballerina: ['지연발레리나', '지연 발레리나', '지연', '지서연', 'JiYeon', 'Jiyeon', 'Ji SuhYeon', 'S24', '발레리나', 'ballerina', '퍼즐', 'puzzle', '직캠', 'fancam', '방명록', 'guestbook']
 };
 
 export function isSupportedLang(value) {
