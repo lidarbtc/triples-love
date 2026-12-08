@@ -586,6 +586,18 @@ export const sites = [
     links: [{ label: "GitHub", url: "https://github.com/twkenxtis/cosmo-talk-web" }],
     accent: "violet",
   },
+  {
+    id: "jiyeonballerina",
+    name: "Jiyeon Ballerina",
+    domain: "jiyeonballerina.love",
+    url: "https://www.jiyeonballerina.love/",
+    category: "hub",
+    addedAt: "2026-12-08T19:55:00+09:00",
+    tagline: "JiYeon fan archive and puzzle",
+    description: "A fansite for tripleS member JiYeon (S24) featuring official photos, fancams, and curated video playlists from variety shows, COSMO Live, and pre-debut. Play the Jiyeon Puzzle game or leave a message on the fan board.",
+    badges: ["photos & videos", "puzzle game", "fan messages"],
+    accent: "amber",
+  },
 ];
 
 export const categories = [
